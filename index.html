@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FA Code - Curso de Programação</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#070a12;
+    color:white;
+}
+
+header{
+    background:#0d1424;
+    padding:20px;
+    text-align:center;
+    border-bottom:1px solid #27334c;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#00cfff;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#070a12,#11203b);
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero h1 span{
+    color:#00d9ff;
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+    color:#bfc8d9;
+    line-height:1.6;
+    font-size:18px;
+}
+
+.preco{
+    color:#00ff9d;
+    font-size:44px;
+    font-weight:bold;
+    margin:25px;
+}
+
+button{
+    border:0;
+    border-radius:10px;
+    padding:15px 25px;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.comprar{
+    background:#00d9ff;
+    color:#001016;
+}
+
+.comprar:hover{
+    background:#00ff9d;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:45px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#111a2c;
+    border:1px solid #273650;
+    padding:25px;
+    border-radius:15px;
+}
+
+.card h3{
+    color:#00d9ff;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#bac4d6;
+    line-height:1.5;
+}
+
+/* PAGAMENTO */
+
+#pagamento{
+    display:none;
+}
+
+.pix-box{
+    max-width:550px;
+    margin:auto;
+    background:#111a2c;
+    border:1px solid #2b3a58;
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+}
+
+.pix{
+    background:#070a12;
+    border:1px solid #00d9ff;
+    padding:18px;
+    margin:20px 0;
+    border-radius:10px;
+    word-break:break-all;
+    color:#00ff9d;
+    font-size:17px;
+}
+
+.copiar{
+    background:#00ff9d;
+    color:#00120a;
+}
+
+.enviar{
+    background:#00d9ff;
+    color:#001016;
+    margin-top:15px;
+}
+
+.voltar{
+    background:#293650;
+    color:white;
+    margin-top:15px;
+}
+
+.aviso{
+    color:#ffcf5a;
+    margin:20px 0;
+    line-height:1.5;
+}
+
+/* CURSO */
+
+#curso{
+    display:none;
+}
+
+.aula{
+    background:#111a2c;
+    border-left:4px solid #00d9ff;
+    padding:22px;
+    margin:15px 0;
+    border-radius:10px;
+}
+
+.aula h3{
+    color:#00d9ff;
+    margin-bottom:10px;
+}
+
+.codigo{
+    margin-top:15px;
+    background:#05070b;
+    padding:18px;
+    border-radius:10px;
+    color:#00ff9d;
+    font-family:monospace;
+    white-space:pre-wrap;
+    overflow:auto;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#7f8ba3;
+    background:#05070b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">&lt;FA CODE/&gt;</div>
+    <p>Curso de Programação</p>
+</header>
+
+
+<!-- PÁGINA PRINCIPAL -->
+
+<div id="inicio">
+
+<div class="hero">
+
+<h1>Aprenda a <span>Programar</span> 🚀</h1>
+
+<p>
+Aprenda HTML, CSS e JavaScript passo a passo,
+mesmo começando do zero.
+</p>
+
+<div class="preco">
+R$ 20,00
+</div>
+
+<button class="comprar" onclick="abrirPagamento()">
+COMPRAR AGORA
+</button>
+
+</div>
+
+
+<section>
+
+<h2>O que você vai aprender?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🌐 HTML</h3>
+<p>
+Crie a estrutura dos seus primeiros sites.
+Aprenda títulos, textos, imagens, links e botões.
+</p>
+</div>
+
+<div class="card">
+<h3>🎨 CSS</h3>
+<p>
+Aprenda cores, fontes, layouts,
+animações e sites adaptados para celular.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ JavaScript</h3>
+<p>
+Aprenda variáveis, funções, eventos,
+botões e interações.
+</p>
+</div>
+
+<div class="card">
+<h3>🚀 Projetos</h3>
+<p>
+Junte tudo e crie seus próprios projetos
+de programação.
+</p>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+
+<!-- PAGAMENTO PIX -->
+
+<section id="pagamento">
+
+<div class="pix-box">
+
+<h2>💚 Pagamento via Pix</h2>
+
+<p>
+Valor do curso:
+</p>
+
+<h2 style="color:#00ff9d;">
+R$ 20,00
+</h2>
+
+<p style="margin-top:20px;">
+Envie o Pix para esta chave:
+</p>
+
+<div class="pix" id="chavePix">
+chryscrazy.cs@gmail.com
+</div>
+
+<button class="copiar" onclick="copiarPix()">
+📋 COPIAR CHAVE PIX
+</button>
+
+<div class="aviso">
+⚠️ Confira o nome do destinatário no aplicativo
+do seu banco antes de confirmar o Pix.
+</div>
+
+<p>
+Depois de realizar o pagamento, envie o comprovante
+para o e-mail responsável pelo curso.
+</p>
+
+<button class="enviar" onclick="enviarComprovante()">
+📧 ENVIAR COMPROVANTE
+</button>
+
+<br>
+
+<button class="voltar" onclick="voltarInicio()">
+← VOLTAR
+</button>
+
+</div>
+
+</section>
+
+
+<!-- ÁREA DO CURSO -->
+
+<section id="curso">
+
+<h2>🎓 Curso FA Code</h2>
+
+<p style="text-align:center;color:#bbc5d8;margin-bottom:30px;">
+Bem-vindo ao curso! Comece pela primeira aula.
+</p>
+
+<div class="aula">
+
+<h3>📘 Aula 1 — O que é programação?</h3>
+
+<p>
+Programação é o processo de criar instruções
+que um computador consegue executar.
+</p>
+
+</div>
+
+
+<div class="aula">
+
+<h3>🌐 Aula 2 — HTML</h3>
+
+<p>
+HTML é utilizado para criar a estrutura de uma página.
+</p>
+
+<div class="codigo">
+&lt;h1&gt;Meu primeiro site&lt;/h1&gt;
+
+&lt;p&gt;Olá, mundo!&lt;/p&gt;
+
+&lt;button&gt;Clique aqui&lt;/button&gt;
+</div>
+
+</div>
+
+
+<div class="aula">
+
+<h3>🎨 Aula 3 — CSS</h3>
+
+<p>
+CSS serve para modificar a aparência do site.
+</p>
+
+<div class="codigo">
+h1 {
+    color: blue;
+    font-size: 35px;
+}
+
+button {
+    padding: 15px;
+}
+</div>
+
+</div>
+
+
+<div class="aula">
+
+<h3>⚡ Aula 4 — JavaScript</h3>
+
+<p>
+JavaScript permite adicionar interatividade.
+</p>
+
+<div class="codigo">
+function mensagem() {
+    alert("Olá, mundo!");
+}
+</div>
+
+</div>
+
+
+<div class="aula">
+
+<h3>🚀 Aula 5 — Projeto Final</h3>
+
+<p>
+Agora junte HTML, CSS e JavaScript
+para criar seu próprio projeto.
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+© 2026 FA Code — Curso de Programação
+</footer>
+
+
+<script>
+
+function abrirPagamento(){
+
+    document.getElementById("inicio").style.display="none";
+
+    document.getElementById("pagamento").style.display="block";
+
+    window.scrollTo(0,0);
+}
+
+
+function voltarInicio(){
+
+    document.getElementById("pagamento").style.display="none";
+
+    document.getElementById("inicio").style.display="block";
+
+    window.scrollTo(0,0);
+}
+
+
+function copiarPix(){
+
+    const chave =
+    "chryscrazy.cs@gmail.com";
+
+    navigator.clipboard.writeText(chave);
+
+    alert("Chave Pix copiada!");
+}
+
+
+function enviarComprovante(){
+
+    const email =
+    "chryscrazy.cs@gmail.com";
+
+    const assunto =
+    "Comprovante - Curso FA Code";
+
+    const mensagem =
+    "Olá! Fiz o pagamento de R$20,00 do curso FA Code.\\n\\n" +
+    "Nome do comprador: __________________\\n\\n" +
+    "Estou enviando o comprovante do Pix.";
+
+    const url =
+    "mailto:" + email +
+    "?subject=" + encodeURIComponent(assunto) +
+    "&body=" + encodeURIComponent(mensagem);
+
+    window.location.href = url;
+}
+
+</script>
+
+</body>
+</html>
